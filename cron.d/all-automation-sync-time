@@ -1,0 +1,6 @@
+# Rocky Linux 9.x：每天 03:00 校时（需先安装脚本到 /usr/local/bin）
+# 安装: sudo cp cron.d/all-automation-sync-time /etc/cron.d/ && sudo chmod 644 /etc/cron.d/all-automation-sync-time
+# 启用: sudo systemctl enable --now crond
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+0 3 * * * root /usr/local/bin/all-automation-sync-system-time >>/var/log/all-automation/sync-system-time.log 2>&1

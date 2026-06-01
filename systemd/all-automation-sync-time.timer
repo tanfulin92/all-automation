@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily system time sync timer - all-automation
+Documentation=https://github.com/tanfulin92/all-automation
+
+[Timer]
+# 每天 03:00 执行（可按需修改）
+OnCalendar=*-*-* 03:00:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

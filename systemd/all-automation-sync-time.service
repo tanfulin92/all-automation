@@ -1,0 +1,14 @@
+[Unit]
+Description=Sync system time (chrony) - all-automation
+Documentation=https://github.com/tanfulin92/all-automation
+After=network-online.target chronyd.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/all-automation-sync-system-time
+StandardOutput=append:/var/log/all-automation/sync-system-time.log
+StandardError=append:/var/log/all-automation/sync-system-time.log
+
+[Install]
+WantedBy=multi-user.target

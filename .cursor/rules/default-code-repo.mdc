@@ -1,0 +1,12 @@
+---
+description: 默认在此仓库保存与提交代码
+alwaysApply: true
+---
+
+# 默认代码仓库
+
+- 本仓库 `all-automation`（`tanfulin92/all-automation`）是用户的**默认代码保存位置**。
+- 本地路径：`/Users/80032129/Projects/all-automation`
+- 远程：`https://github.com/tanfulin92/all-automation.git`，默认分支 `main`，协议 HTTPS。
+- 新建项目、脚本或自动化相关代码时，优先在本仓库内创建或整理；除非用户指定其他路径或仓库。
+- 仅在用户明确要求时再 `git commit` / `git push`；未要求时不要自动提交。
